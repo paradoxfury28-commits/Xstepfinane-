@@ -1,0 +1,6 @@
+{
+  "name": "X Step Finance",
+  "description": "Modern financial news, analytics, and live market-tracking platform founded by Abhishek Singh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
